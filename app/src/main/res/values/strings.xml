@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Movozen Pocket Dashcam</string>
+    <string name="title_dashcam">POCKET DASHCAM</string>
+    <string name="roll_number_hint">ROLL NUMBER (e.g. 22BCS0421)</string>
+    <string name="btn_start_stream">REC · START DASHCAM</string>
+    <string name="btn_stop_stream">STOP DASHCAM</string>
+    <string name="btn_switch_cam">SWITCH CAM</string>
+    <string name="btn_dual_mode">DUAL CAM STREAM</string>
+    <string name="status_offline">DISCONNECTED</string>
+    <string name="status_connecting">CONNECTING...</string>
+    <string name="status_live">● LIVE STREAMING</string>
+    <string name="status_reconnecting">⚠️ AUTO-RECONNECTING...</string>
+    <string name="label_fps">FPS: 0</string>
+    <string name="label_bitrate">Bitrate: 0 Kbps</string>
+    <string name="label_duration">Duration: 00:00</string>
+</resources>

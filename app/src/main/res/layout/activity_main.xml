@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    tools:context=".MainActivity">
+
+    <!-- Camera Preview OpenGlView -->
+    <com.pedro.library.view.OpenGlView
+        android:id="@+id/openglView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:keepAspectRatio="true"
+        app:aspectRatioMode="adjust"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Optional Second Camera Preview for Dual Cam mode -->
+    <com.pedro.library.view.OpenGlView
+        android:id="@+id/openglViewSecondary"
+        android:layout_width="160dp"
+        android:layout_height="120dp"
+        android:layout_margin="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/bottomControlPanel"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Top Overlay Header Panel -->
+    <LinearLayout
+        android:id="@+id/topHeaderPanel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#CC0F172A"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/tvBrand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MOVOZEN DASHCAM"
+            android:textColor="@color/primary_accent"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginEnd="16dp" />
+
+        <!-- Roll Number Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="220dp"
+            android:layout_height="wrap_content"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+            android:hint="@string/roll_number_hint"
+            app:boxStrokeColor="@color/primary_accent"
+            app:hintTextColor="@color/text_secondary">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etRollNo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textCapCharacters"
+                android:maxLines="1"
+                android:textColor="@color/text_primary"
+                android:textSize="14sp"
+                android:text="22BCS0421" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Status Badge -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:background="@color/bg_card"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            android:text="@string/status_offline"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <!-- Telemetry Stats -->
+        <TextView
+            android:id="@+id/tvTelemetry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FPS: 0 | Bitrate: 0 Kbps | 00:00"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:fontFamily="monospace" />
+
+    </LinearLayout>
+
+    <!-- Bottom Overlay Controls Panel -->
+    <LinearLayout
+        android:id="@+id/bottomControlPanel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#CC0F172A"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <!-- Switch Camera Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSwitchCam"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="54dp"
+            android:text="@string/btn_switch_cam"
+            android:textColor="@color/text_primary"
+            app:strokeColor="@color/bg_card_border"
+            android:layout_marginEnd="12dp" />
+
+        <!-- Dual Stream Toggle Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnDualStream"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="54dp"
+            android:text="@string/btn_dual_mode"
+            android:textColor="@color/secondary_accent"
+            app:strokeColor="@color/secondary_accent"
+            android:layout_marginEnd="16dp" />
+
+        <!-- Start/Stop Stream Main Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStartStop"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:text="@string/btn_start_stream"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/live_red"
+            app:cornerRadius="8dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
