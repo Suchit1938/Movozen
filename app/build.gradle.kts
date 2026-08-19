@@ -47,7 +47,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-service:2.7.0")
 
     // RTMP Streaming Engine (RootEncoder by pedroSG94)
-    implementation("com.github.pedroSG94.RootEncoder:rootencoder:2.4.4")
+    implementation("com.github.pedroSG94.RootEncoder:library:2.4.4")
 
     // Testing Dependencies
     testImplementation("junit:junit:4.13.2")

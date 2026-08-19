@@ -1,0 +1,196 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.movozen.pocketdashcam"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Network permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <!-- Camera & Audio permissions -->
+16    <uses-permission android:name="android.permission.CAMERA" />
+16-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:10:5-65
+16-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:10:22-62
+17    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+17-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:11:5-71
+17-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:11:22-68
+18
+19    <!-- Background Service & WakeLock permissions for Tier 3 -->
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+20-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:14:5-77
+20-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:14:22-74
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+21-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:15:5-84
+21-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:15:22-81
+22    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+22-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:16:5-88
+22-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:16:22-85
+23    <uses-permission android:name="android.permission.WAKE_LOCK" />
+23-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:17:5-68
+23-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:17:22-65
+24    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+24-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:18:5-77
+24-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:18:22-74
+25
+26    <uses-feature
+26-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:20:5-22:35
+27        android:name="android.hardware.camera"
+27-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:21:9-47
+28        android:required="true" />
+28-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:22:9-32
+29    <uses-feature
+29-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:23:5-25:36
+30        android:name="android.hardware.camera.autofocus"
+30-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:24:9-57
+31        android:required="false" />
+31-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:25:9-33
+32    <uses-feature
+32-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:26:5-28:36
+33        android:name="android.hardware.camera.front"
+33-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:27:9-53
+34        android:required="false" />
+34-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:28:9-33
+35
+36    <permission
+36-->[androidx.core:core:1.12.0] C:\Users\BIT\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+37        android:name="com.movozen.pocketdashcam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.12.0] C:\Users\BIT\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.12.0] C:\Users\BIT\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.movozen.pocketdashcam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.12.0] C:\Users\BIT\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.12.0] C:\Users\BIT\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:30:5-58:19
+43        android:name="com.movozen.pocketdashcam.DashcamApp"
+43-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:31:9-35
+44        android:allowBackup="true"
+44-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:32:9-35
+45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+45-->[androidx.core:core:1.12.0] C:\Users\BIT\.gradle\caches\transforms-3\d1e4a685b1001794fbcfe4ee9c157a7e\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+46        android:debuggable="true"
+47        android:extractNativeLibs="false"
+48        android:icon="@android:drawable/ic_menu_camera"
+48-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:33:9-56
+49        android:label="Movozen Dashcam"
+49-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:34:9-40
+50        android:supportsRtl="true"
+50-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:35:9-35
+51        android:theme="@style/Theme.PocketDashcam"
+51-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:36:9-51
+52        android:usesCleartextTraffic="true" >
+52-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:37:9-44
+53        <activity
+53-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:40:9-50:20
+54            android:name="com.movozen.pocketdashcam.MainActivity"
+54-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:41:13-41
+55            android:configChanges="orientation|screenSize|keyboardHidden|screenLayout"
+55-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:42:13-87
+56            android:exported="true"
+56-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:43:13-36
+57            android:launchMode="singleTop"
+57-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:44:13-43
+58            android:screenOrientation="sensorLandscape" >
+58-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:45:13-56
+59            <intent-filter>
+59-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:46:13-49:29
+60                <action android:name="android.intent.action.MAIN" />
+60-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:47:17-69
+60-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:47:25-66
+61
+62                <category android:name="android.intent.category.LAUNCHER" />
+62-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:48:17-77
+62-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:48:27-74
+63            </intent-filter>
+64        </activity>
+65
+66        <service
+66-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:52:9-56:65
+67            android:name="com.movozen.pocketdashcam.DashcamService"
+67-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:53:13-43
+68            android:enabled="true"
+68-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:54:13-35
+69            android:exported="false"
+69-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:55:13-37
+70            android:foregroundServiceType="camera|microphone" />
+70-->C:\Users\BIT\OneDrive\Desktop\MovozenProject\app\src\main\AndroidManifest.xml:56:13-62
+71
+72        <provider
+72-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+74            android:authorities="com.movozen.pocketdashcam.androidx-startup"
+74-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+75            android:exported="false" >
+75-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+76            <meta-data
+76-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+78                android:value="androidx.startup" />
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\BIT\.gradle\caches\transforms-3\9dba3473c2e7ab91e493b9371a42d8d3\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\BIT\.gradle\caches\transforms-3\4c2924f70e8c04987f83fcfd1bb151d3\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+80-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\BIT\.gradle\caches\transforms-3\4c2924f70e8c04987f83fcfd1bb151d3\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+81                android:value="androidx.startup" />
+81-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\BIT\.gradle\caches\transforms-3\4c2924f70e8c04987f83fcfd1bb151d3\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+84                android:value="androidx.startup" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+85        </provider>
+86
+87        <receiver
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+88            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+89            android:directBootAware="false"
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+90            android:enabled="true"
+90-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+91            android:exported="true"
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+92            android:permission="android.permission.DUMP" >
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+94                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+97                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+100                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+101            </intent-filter>
+102            <intent-filter>
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+103                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\BIT\.gradle\caches\transforms-3\ee77c6148e535550acd02ec4a55fcb7f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+104            </intent-filter>
+105        </receiver>
+106    </application>
+107
+108</manifest>

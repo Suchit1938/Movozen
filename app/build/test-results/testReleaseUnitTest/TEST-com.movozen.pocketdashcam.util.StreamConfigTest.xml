@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.movozen.pocketdashcam.util.StreamConfigTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-08-19T04:47:11" hostname="DESKTOP-R9NIR7V" time="0.001">
+  <properties/>
+  <testcase name="testCodecConfigSettings" classname="com.movozen.pocketdashcam.util.StreamConfigTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

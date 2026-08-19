@@ -48,13 +48,14 @@ class DashcamService : Service(), ConnectChecker {
 
     private var streamStartTime: Long = 0
     private var isReconnecting = false
+    private var currentBitrateKbps: Long = 0
 
     private val telemetryRunnable = object : Runnable {
         override fun run() {
             if (isStreaming) {
                 val duration = if (streamStartTime > 0) (System.currentTimeMillis() - streamStartTime) / 1000 else 0
-                val bitrate = (rtmpCameraFront?.bitrate ?: 0) / 1024
-                val fps = rtmpCameraFront?.fps ?: 25
+                val bitrate = currentBitrateKbps
+                val fps = StreamConfig.VIDEO_FPS
                 listener?.onTelemetryUpdate(bitrate, fps, duration)
                 mainHandler.postDelayed(this, 1000)
             }
@@ -78,6 +79,7 @@ class DashcamService : Service(), ConnectChecker {
                 override fun onConnectionStarted(url: String) {}
                 override fun onConnectionSuccess() { Log.d(TAG, "Back Camera Connected") }
                 override fun onConnectionFailed(reason: String) { Log.e(TAG, "Back Camera Failed: $reason") }
+                override fun onNewBitrate(bitrate: Long) {}
                 override fun onDisconnect() { Log.d(TAG, "Back Camera Disconnected") }
                 override fun onAuthError() {}
                 override fun onAuthSuccess() {}
@@ -232,10 +234,16 @@ class DashcamService : Service(), ConnectChecker {
             mainHandler.postDelayed({
                 if (isStreaming) {
                     val frontUrl = RtmpUrlBuilder.buildFrontStreamUrl(rollNumber)
-                    rtmpCameraFront?.reconnect(3000, frontUrl)
+                    if (rtmpCameraFront?.isStreaming == false) {
+                        rtmpCameraFront?.startStream(frontUrl)
+                    }
                 }
             }, 3000)
         }
+    }
+
+    override fun onNewBitrate(bitrate: Long) {
+        currentBitrateKbps = bitrate / 1000
     }
 
     override fun onDisconnect() {

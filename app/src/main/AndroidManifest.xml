@@ -30,9 +30,8 @@
     <application
         android:name=".DashcamApp"
         android:allowBackup="true"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@android:drawable/ic_menu_camera"
         android:label="Movozen Dashcam"
-        android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.PocketDashcam"
         android:usesCleartextTraffic="true"

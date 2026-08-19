@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\BIT\\.gradle\\daemon\\8.2\\com.movozen.pocketdashcam.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\BIT\\.gradle\\daemon\\8.2\\com.movozen.pocketdashcam.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.movozen.pocketdashcam.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.movozen.pocketdashcam.app-main-39:/layout/activity_main.xml"
+    }
+]
